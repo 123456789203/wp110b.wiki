@@ -1,0 +1,10 @@
+# Javascript 介紹**
+ 1.Javascript是一個輕量型的程式語言。網頁瀏覽器收到文字格式的 JavaScript 程式碼，並直接執行，現代的 JavaScript 直譯器實際上會使用一種稱為即時編譯的技術來提升執行表現。 JavaScript 被使用時，原始程式會被編譯成更快二進位格式，讓它們能更有效率的運行。
+Javascript 基本特點:
+1.一種解釋性程式語言
+2.主要用來向HTML語言HTML頁面添加互動行為。
+3.直接嵌入HTML頁面，寫成單獨的js檔案有利於結構和行為的分離
+Javascript特性:
+JavaScript被作為客戶端手稿語言在使用者的瀏覽器上運行，不需要伺服器的支援。早期程式設計師比較青睞於JavaScript以減少對伺服器的負擔，隨著伺服器變得強大，程式員更喜歡運行於伺服器端的指令碼保證安全。同時，特殊功能依賴JavaScript在客戶端進行支援，JavaScript逐漸被用來編寫伺服器端程式。
+Javascript 指令化和結構化:
+avaScript從支援許多C語言的結構化編程，語法作用域是一個例外：JavaScript在過去只支援使用var關鍵字來定義變數的函式作用域。和C語言一樣，JavaScript中的表達式和語句是不同的。有一點格式上的不同，JavaScript支援自動在語句末添加分號。
